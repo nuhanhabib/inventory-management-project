@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System - Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Log in to E-commerce Platform</h2>
+        <form action="login.php" method="POST">
+            <div class="form-group">
+                <label for="userid">Username:</label>
+                <input type="email" id="userid" name="userid" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+        <div class="links">
+            <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+            <!-- <p><a href="#">Forgot Password?</a></p> -->
+        </div>
+    </div>
+</body>
+</html>

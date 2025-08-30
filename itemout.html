@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Out</title>
+    <link rel="stylesheet" href="itemout.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Item Out</h2>
+        <form method="POST" action="process_item_out.php">
+            <label for="item_id">Item ID:</label>
+            <input type="text" id="item_id" name="item_id" required>
+            
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

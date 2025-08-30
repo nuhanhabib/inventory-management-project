@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="interphase.css">
+</head>
+<body>
+    <header>
+        <h1>Inventory Management System</h1>
+        <button class="logout-btn" onclick="window.location.href='login.html'">Logout</button>
+    </header>
+    <div class="sidebar">
+        <h3>Navigation</h3>
+        <a href="interphase.html" class="active">Home</a>
+        <a href="information.php">Information</a>
+        <a href="supplier.html">Stock In</a>
+        <a href="index.php">Items</a>
+        <a href="additem.html">Item Add</a>
+        <a href="itemout.html">Item Out</a>
+        <a href="inventory.php">Backup and Restore</a>
+    </div>
+    <div class="main-content">
+        <h2>Dashboard</h2>
+        <div class="card-container">
+            <div class="card">
+                <a href="information.php" style="text-decoration: none; color: inherit;">
+                <img src="user-icon.jpeg" alt="Users Icon">
+                <h3>Information</h3>
+            </a>
+            </div>
+            <div class="card">
+                <a href="supplier.html" style="text-decoration: none; color: inherit;">
+                    <img src="supply-icon.png" alt="Suppliers Icon">
+                    <h3>Stock In</h3>
+                </a>
+            </div>
+            <div class="card">
+                <a href="index.php" style="text-decoration: none; color: inherit;">
+                <img src="items-icon.jpg" alt="Items Icon">
+                <h3>Items</h3>
+            </a>
+            </div>
+        </div>
+        <div class="card-container">
+            <div class="card">
+                <a href="additem.html" style="text-decoration: none; color: inherit;">
+                    <img src="item-icon.jpeg" alt="Item Add Icon">
+                    <h3>Item Add</h3>
+                </a>
+            </div>
+            <div class="card">
+                <a href="itemout.html" style="text-decoration: none; color: inherit;">
+                <img src="item-out.png" alt="Item Out Icon">
+                <h3>Item Out</h3>
+                </a>
+            </div>
+            <div class="card">
+                <a href="inventory.php" style="text-decoration: none; color: inherit;">
+                <img src="backup-icon.jpg" alt="Backup Icon">
+                <h3>Backup and Restore</h3>
+            </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
